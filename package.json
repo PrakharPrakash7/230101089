@@ -1,0 +1,8 @@
+{
+  "name": "affordmed",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "test:logging": "node logging_middleware/test.js"
+  }
+}
