@@ -3,6 +3,8 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "test:logging": "node logging_middleware/test.js"
+    "test:logging": "node logging_middleware/test.js",
+    "stage1": "node notification_app_be/stage1.js",
+    "test:stage1": "node notification_app_be/stage1.test.js"
   }
 }
